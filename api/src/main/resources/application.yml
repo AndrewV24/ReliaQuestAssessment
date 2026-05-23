@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: entry-level-java-challenge
+  security:
+    user:
+      name: admin
+      password: secret
